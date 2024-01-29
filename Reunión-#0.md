@@ -10,7 +10,10 @@
 
 # Reparto de trabajo
 ## A realizar por todos
-- [Decidir servicio utilizado para la máquina virtual](https://github.com/Arquisoft/wiq_es3b/issues/2)
 - [Decidir la tecnología a utilizar en el FrontEnd](https://github.com/Arquisoft/wiq_es3b/issues/1)
+- [Decidir servicio utilizado para la máquina virtual](https://github.com/Arquisoft/wiq_es3b/issues/2)
 - [Decidir tipo de base de datos](https://github.com/Arquisoft/wiq_es3b/issues/3)
 - [Decidir tecnología back-end](https://github.com/Arquisoft/wiq_es3b/issues/4)
+
+# Decisiones tomadas
+
