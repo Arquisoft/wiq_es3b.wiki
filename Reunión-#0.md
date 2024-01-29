@@ -16,4 +16,6 @@
 - [Decidir tecnología back-end](https://github.com/Arquisoft/wiq_es3b/issues/4)
 
 # Decisiones tomadas
+- Hemos decidido utilizar React como tecnología Front-End y Node.js como tecnología Back-End
+
 
