@@ -26,7 +26,9 @@
 ### Juan
 - [09_architecture_decisions](https://github.com/Arquisoft/wiq_es3b/issues/11)
 - [10_quality_requirements](https://github.com/Arquisoft/wiq_es3b/issues/17)
-
+### Alfonso
+- [11_technical_risks](https://github.com/Arquisoft/wiq_es3b/issues/12)
+- [12_glossary](https://github.com/Arquisoft/wiq_es3b/issues/14)
 
 # Decisiones tomadas
 
