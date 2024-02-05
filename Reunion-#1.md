@@ -15,11 +15,14 @@
 - [01_introduction_and_goals](https://github.com/Arquisoft/wiq_es3b/issues/5)
 - [02_architecture_constraints.adoc](https://github.com/Arquisoft/wiq_es3b/issues/6)
 ### Ángel
-- [System scope and context](https://github.com/Arquisoft/wiq_es3b/issues/7)
-- [Solution Strategy](https://github.com/Arquisoft/wiq_es3b/issues/15)
+- [03_System scope and context](https://github.com/Arquisoft/wiq_es3b/issues/7)
+- [04_Solution Strategy](https://github.com/Arquisoft/wiq_es3b/issues/15)
 ### Gabriel
 - [05_building_block_view](https://github.com/Arquisoft/wiq_es3b/issues/8)
 - [06_runtime_view](https://github.com/Arquisoft/wiq_es3b/issues/10)
+### Alberto
+- [07_Deployment View](https://github.com/Arquisoft/wiq_es3b/issues/9)
+- [08_Cross-Cutting concepts](https://github.com/Arquisoft/wiq_es3b/issues/13)
 
 
 # Decisiones tomadas
