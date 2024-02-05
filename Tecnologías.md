@@ -1,1 +1,0 @@
-Documentación de las tecnologías utilizadas.
