@@ -12,14 +12,12 @@
 # Reparto de trabajo
 ## Documentación
 ### Miguel
-[01_introduction_and_goals](https://github.com/Arquisoft/wiq_es3b/issues/5)
-[02_architecture_constraints.adoc](https://github.com/Arquisoft/wiq_es3b/issues/6)
-
+- [01_introduction_and_goals](https://github.com/Arquisoft/wiq_es3b/issues/5)
+- [02_architecture_constraints.adoc](https://github.com/Arquisoft/wiq_es3b/issues/6)
 ### Ángel
-[System scope and context](https://github.com/Arquisoft/wiq_es3b/issues/7)
-[Solution Strategy](https://github.com/Arquisoft/wiq_es3b/issues/15)
-
+- [System scope and context](https://github.com/Arquisoft/wiq_es3b/issues/7)
+- [Solution Strategy](https://github.com/Arquisoft/wiq_es3b/issues/15)
 ### Gabriel
-[05_building_block_view](https://github.com/Arquisoft/wiq_es3b/issues/8)
-[06_runtime_view](https://github.com/Arquisoft/wiq_es3b/issues/10)
+- [05_building_block_view](https://github.com/Arquisoft/wiq_es3b/issues/8)
+- [06_runtime_view](https://github.com/Arquisoft/wiq_es3b/issues/10)
 
