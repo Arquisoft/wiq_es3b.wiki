@@ -21,3 +21,6 @@
 - [05_building_block_view](https://github.com/Arquisoft/wiq_es3b/issues/8)
 - [06_runtime_view](https://github.com/Arquisoft/wiq_es3b/issues/10)
 
+
+# Decisiones tomadas
+
