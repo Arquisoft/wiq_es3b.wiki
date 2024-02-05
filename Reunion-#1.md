@@ -31,4 +31,11 @@
 - [12_glossary](https://github.com/Arquisoft/wiq_es3b/issues/14)
 
 # Decisiones tomadas
+## Tecnología Front-End
+En el front-end vamos a utilizar [React](https://github.com/Arquisoft/wiq_es3b/issues/1).
+## Tecnología Back-End
+En el back-end vamos a utilizar [NodeJS](https://github.com/Arquisoft/wiq_es3b/issues/4).
+## Tecnología Base de datos
+En la base de datos vamos a utilizar [MongoDB](https://github.com/Arquisoft/wiq_es3b/issues/3).
+
 
