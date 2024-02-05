@@ -1,1 +1,19 @@
-Welcome to the wiq_es3b wiki!
+## Introducción
+Esta es la documentación del proyecto WIQ realizado por HappySw. El proyecto tiene como destinatario a RTVE y consiste en la realización de una versión online de un concurso de pregunta, similar a "*Saber y Ganar*"
+
+## Equipo de desarrollo
+| Miembro del equipo | Identificador | Enlace al GitHub |
+|:----------------:|:-------:|:--------:|
+|Alberto Fernández Azcoaga|UO179637|[GitHub](https://github.com/AlbertoFAz)|
+|Juan Hermosa Casaprima|UO276839|[GitHub](https://github.com/uo276839)|
+|Alfonso González Lamuño|UO276976|[GitHub](https://github.com/uo276976)|
+|Miguel Méndez Murias|UO287687|[GitHub](https://github.com/UO287687)|
+|Ángel Moltó Álvarez|UO287747|[GitHub](https://github.com/UO287747)|
+|Gabriel García Martínez|UO289097|[GitHub](https://github.com/uo289097)|
+
+
+## Actas
+|Fecha|Actas de reuniones|
+|:----:|:-----:|
+|29/01/2024|[Reunión 0](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%230)|
+|05/02/2024|[Reunión 1](https://github.com/Arquisoft/wiq_es3b/wiki/Reunion-%231)|
