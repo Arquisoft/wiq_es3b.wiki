@@ -23,6 +23,9 @@
 ### Alberto
 - [07_Deployment View](https://github.com/Arquisoft/wiq_es3b/issues/9)
 - [08_Cross-Cutting concepts](https://github.com/Arquisoft/wiq_es3b/issues/13)
+### Juan
+- [09_architecture_decisions](https://github.com/Arquisoft/wiq_es3b/issues/11)
+- [10_quality_requirements](https://github.com/Arquisoft/wiq_es3b/issues/17)
 
 
 # Decisiones tomadas
