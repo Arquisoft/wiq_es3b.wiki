@@ -1,6 +1,5 @@
-## Contexto
-Se requiere React para construir la interfaz gráfica que usa el usuario para interactuar con la aplicación.
+## Context
+React is required to build the graphical interface that the user interacts with to use the application.
 
-## Decisión
-
-Se decide usar React ya que es la opción recomendada por el profesorado de la asignatura y una de las tecnologías más usadas en este ámbito de aplicaciones web, por lo que dispone de una gran documentación y ejemplos en Internet.
+## Decision
+It is decided to use React since it is the recommended option by the subject's faculty and one of the most widely used technologies in this area of web applications, thus having extensive documentation and examples available on the Internet.
