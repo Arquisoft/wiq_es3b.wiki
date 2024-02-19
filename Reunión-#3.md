@@ -9,6 +9,6 @@
 - Juan Hermosa Casaprima
 
 # Reparto de trabajo
-Estuvimos arreglando la documentación
+Estuvimos arreglando cada uno su parte de la documentación
 
 # Decisiones tomadas
