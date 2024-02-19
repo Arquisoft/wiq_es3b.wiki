@@ -9,18 +9,6 @@
 - Juan Hermosa Casaprima
 
 # Reparto de trabajo
-## Documentación
-### Miguel
-
-### Ángel
-
-### Gabriel
-
-### Alberto
-
-### Juan
-
-### Alfonso
-
+Estuvimos arreglando la documentación
 
 # Decisiones tomadas
