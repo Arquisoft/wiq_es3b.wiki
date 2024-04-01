@@ -21,3 +21,6 @@ Esta es la documentación del proyecto WIQ realizado por HappySw. El proyecto ti
 |19/02/2024|[Reunión 3](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%233)|
 |26/02/2024|[Reunión 4](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%234)|
 |04/03/2024|[Reunión 5](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%235)|
+|11/03/2024|[Reunión 6](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%236)|
+|18/03/2024|[Reunión 7](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%237)|
+|01/04/2024|[Reunión 8](https://github.com/Arquisoft/wiq_es3b/wiki/Reuni%C3%B3n-%238)|
