@@ -4,8 +4,6 @@ Esta es la documentación del proyecto WIQ realizado por HappySw. El proyecto ti
 ## Equipo de desarrollo
 | Miembro del equipo | Identificador | Enlace al GitHub |
 |:----------------:|:-------:|:--------:|
-|Alberto Fernández Azcoaga|UO179637|[GitHub](https://github.com/AlbertoFAz)|
-|Juan Hermosa Casaprima|UO276839|[GitHub](https://github.com/uo276839)|
 |Alfonso González Lamuño|UO276976|[GitHub](https://github.com/uo276976)|
 |Miguel Méndez Murias|UO287687|[GitHub](https://github.com/UO287687)|
 |Ángel Moltó Álvarez|UO287747|[GitHub](https://github.com/UO287747)|
